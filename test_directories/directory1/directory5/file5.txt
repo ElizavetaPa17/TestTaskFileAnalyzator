@@ -1,0 +1,3 @@
+bool operator==(std::default_sentinel_t) const noexcept {
+	return *this == recursive_directory_iterator();
+}

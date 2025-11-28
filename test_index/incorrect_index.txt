@@ -1,0 +1,547 @@
+WORD: nobis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: accusamus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: britain
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+---
+WORD: at
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: quas
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: vero
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: eos
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: possimus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: ut
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+LINE: 12
+---
+WORD: rerum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+LINE: 9
+LINE: 11
+---
+WORD: dignissimos
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: libero
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: et
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+LINE: 2
+LINE: 4
+LINE: 5
+LINE: 9
+LINE: 10
+LINE: 11
+---
+WORD: dolores
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: iusto
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: mollitia
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: in
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: odio
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: ducimus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+---
+WORD: maxime
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: qui
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 0
+LINE: 3
+---
+WORD: blanditiis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: praesentium
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: excepturi
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: perferendis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: voluptatum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: sunt
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: deleniti
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: facere
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: atque
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: cupiditate
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: corrupti
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: cumque
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: quos
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 1
+---
+WORD: quo
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: officia
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: molestias
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: soluta
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: laborum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: sint
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+LINE: 11
+---
+WORD: placeat
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: dog
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 0
+---
+WORD: occaecati
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 2
+---
+WORD: quidem
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: non
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+LINE: 11
+---
+WORD: facilis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: provident
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: similique
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: nihil
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: deserunt
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 3
+---
+WORD: animi
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: hic
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 11
+---
+WORD: id
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+LINE: 7
+---
+WORD: nam
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: est
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+LINE: 5
+LINE: 6
+LINE: 8
+---
+WORD: expedita
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: dolorum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: recursive
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 1
+---
+WORD: fuga
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: harum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 4
+---
+WORD: distinctio
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 5
+---
+WORD: tempore
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: quod
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: cum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: eligendi
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: optio
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 6
+---
+WORD: omnis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 8
+---
+WORD: impedit
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: minus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 7
+---
+WORD: voluptas
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 8
+---
+WORD: assumenda
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 8
+---
+WORD: dolor
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 8
+---
+WORD: repellendus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 8
+---
+WORD: false
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 1
+LINE: 2
+---
+WORD: temporibus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+---
+WORD: autem
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+---
+WORD: juice
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 1
+---
+WORD: quibusdam
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+---
+WORD: aut
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+LINE: 12
+LINE: 13
+---
+WORD: officiis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+---
+WORD: debitis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 9
+---
+WORD: necessitatibus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+---
+WORD: saepe
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+---
+WORD: eveniet
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+---
+WORD: voluptates
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+---
+WORD: repudiandae
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+---
+WORD: test
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 10
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 0
+LINE: 2
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 3
+---
+WORD: molestiae
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 11
+---
+WORD: recusandae
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 11
+---
+WORD: itaque
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 11
+---
+WORD: earum
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 11
+---
+WORD: tenetur
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+---
+WORD: a
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+---
+WORD: sapiente
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+---
+WORD: delectus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+---
+WORD: reiciendis
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+---
+WORD: of
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+LINE: 5
+---
+WORD: voluptatibus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 12
+---
+WORD: maiores
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: alias
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: consequatur
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: doloribus
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: asperiores
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: repellat
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory4\file3.txt
+LINE: 13
+---
+WORD: bool
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: operator
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: std
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: c
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 0
+---
+WORD: default
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: sentinel
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: t
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: const
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: noexcept
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 0
+---
+WORD: return
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 1
+---
+WORD: this
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 1
+---
+WORD: directory
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 1
+---
+WORD: iterator
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory1\directory5\file5.txt
+LINE: 1
+---
+WORD: lala
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 0
+---
+WORD: true
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 1
+---
+WORD: string
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\directory2\file8.txt
+LINE: 1
+---
+WORD: cat
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 0
+---
+WORD: apple
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 1
+---
+WORD: orange
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 1
+---
+WORD: london
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+LINE: 3
+---
+WORD: is
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+---
+WORD: capital
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+---
+WORD: great
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 2
+---
+WORD: capital1
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 5
+---
+WORD: greatest
+FILE: C:\\cpp_projects\\TestTaskFileAnalyzator\\test_directories\file1.txt
+LINE: 5
+---
